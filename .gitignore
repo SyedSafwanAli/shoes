@@ -1,0 +1,19 @@
+# Old backend copy (live backend is at C:\xampp\htdocs\backend)
+backend/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
